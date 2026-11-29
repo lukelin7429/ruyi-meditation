@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-11-29
+
+- Fascicle 16 now ends at 「復次，一切法中，皆能成辦，不惜身命，是為身精進；求一切禪定、智慧時，心不懈惓，是為心精進。」
+- Resume with 「復次，身精進者，受諸懃苦，終不懈廢。如說：『波羅柰國梵摩達王，遊獵於野林中。』」, beginning the deer-king narrative.
+- Added 3,243 Chinese characters, excluding punctuation and whitespace, in 43 individually aligned paragraph pairs. The entire addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0176a07 through 0178b09. Original inline glosses, including the names of the cauldrons, cold-hell explanations, and birth-body/Dharma-body note, are preserved and counted; editorial apparatus is excluded.
+- Preserve the narrated karmic setting of the hell descriptions and the transition to the bodhisattva's compassion and diligence. Keep the distinction between bodily and mental diligence and between the birth body and body of Dharma nature. Uncertain names retain Chinese romanizations with source characters.
+- Each Chinese paragraph and English counterpart have their own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop.
+
 ## Translation progress — 2026-11-27
 
 - Fascicle 15 is complete, ending at 「我當為此眾生故，懃修精進，早成佛道而度脫之。」 Fascicle 16 begins Part Twenty-Seven and now ends at 「如是等種種惡口讒賊，故受此罪。」 after the description of the Black Rope Hell.
