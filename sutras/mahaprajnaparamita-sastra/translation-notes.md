@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-11-30
+
+- Fascicle 16 is complete, ending at 「如是種種因緣相，名為精進波羅蜜。」 Fascicle 17 begins Part Twenty-Eight and now ends at 「以是故，欲得淨智慧者，行此禪定。」
+- Resume in fascicle 17 at 0180c12: 「復次，若求世間近事，不能專心，則事業不成，何況甚深佛道而不用禪定！」
+- Added 3,076 Chinese characters: 2,696 in fascicle 16 and 380 in fascicle 17, excluding punctuation, whitespace, and textual-layer markers. All 40 new paragraph pairs (35 and 5 respectively) use individual translation-row elements. Both additions continuously match CBETA XML, Taishō T25, no. 1509, within 0178b09–0180b07 and 0180b17–0180c11. Fascicle headings, colophons, and editorial apparatus are excluded.
+- Preserve the full deer-king, Dharma-loving ascetic, and fire-fighting pheasant narratives. Distinguish the limitations of beginning bodhisattvas' practice from the later integration of the perfections. Keep the explanation of illusory effort and true diligence together, without replacing it by a rejection of practice.
+- Fascicle 17 retains bold sutra/treatise markers and the aligned paragraph-start layout, with blank space beneath the shorter cell. The index and fascicle navigation link to the new page; fascicle 16 is marked complete.
+
 ## Translation progress — 2026-11-29
 
 - Fascicle 16 now ends at 「復次，一切法中，皆能成辦，不惜身命，是為身精進；求一切禪定、智慧時，心不懈惓，是為心精進。」
