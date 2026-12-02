@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-02
+
+- Fascicle 17 now ends at 「此耶輸陀羅，非但今世以歡喜丸惑我，乃往過去世時，亦以歡喜丸惑我！」
+- Resume within 0183a15: 「爾時，世尊為諸比丘說本生因緣：過去久遠世時，婆羅㮈國山中有仙人。」, introducing the one-horned ascetic's past-life story.
+- Added 3,102 Chinese characters, excluding punctuation and whitespace, in 42 individually aligned paragraph pairs. The entire addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0180c12 through part of 0183a15. Original inline glosses identifying the five sense objects and five hindrances are preserved and counted; editorial apparatus is excluded.
+- Preserve the verses and narrative settings in the discussion of sensual pleasures, Yaśodharā, and Rāhula. Keep the distinctions between an interlocutor's question, a character's expectation, and the Buddha's response. Translate the source's 欲 here according to context as sensual desire or its pleasurable objects; the earlier wholesome aspiration sense does not apply throughout.
+- Uncertain personal names retain Chinese romanizations with source characters: Afanpoluo (阿梵婆羅), Yuefen (月分), and Qupiye (劬毘耶). Each paragraph pair has its own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop.
+
 ## Translation progress — 2026-11-30
 
 - Fascicle 16 is complete, ending at 「如是種種因緣相，名為精進波羅蜜。」 Fascicle 17 begins Part Twenty-Eight and now ends at 「以是故，欲得淨智慧者，行此禪定。」
