@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-03
+
+- Fascicle 17 now ends with the four-dhyāna verse at 「是故佛世尊，第四禪中說，先已斷憂喜，今則除苦樂。」
+- Resume at 0185c28 with 「復次，持戒清淨，閑居獨處，守攝諸根，初夜後夜，專精思惟，棄捨外樂，以禪自娛。」, followed by the Abhidharma explanation of the dhyānas and their factors.
+- Added 3,245 Chinese characters, excluding punctuation and whitespace, in 46 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0183a15 through the four-dhyāna verse ending at 0185c27. Editorial apparatus is excluded.
+- Preserve the complete one-horned ascetic narrative, followed by the five hindrances and five practices. Translate the wholesome 欲 in the five practices as aspiration, distinct from sensual desire. Use initial and sustained thought for 覺觀, and distinguish joy from happiness/pleasure in the dhyāna descriptions.
+- The ascetic narrative remains attributed to the Buddha's past-life account. Shanda (扇陀) retains a Chinese romanization rather than an uncertain Indic reconstruction. Keep the verses and meditation classifications complete.
+- Each Chinese paragraph and English counterpart have their own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop.
+
 ## Translation progress — 2026-12-02
 
 - Fascicle 17 now ends at 「此耶輸陀羅，非但今世以歡喜丸惑我，乃往過去世時，亦以歡喜丸惑我！」
