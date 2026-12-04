@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-04
+
+- Fascicle 17 now ends at 「以是故，菩薩心中名禪波羅蜜，餘人但名禪。」
+- Resume within 0188a19: 「復次，外道、聲聞、菩薩皆得禪定。而外道禪中有三種患：或味著，或邪見，或憍慢」。
+- Added 3,156 Chinese characters, excluding punctuation and whitespace, in 57 individually aligned paragraph pairs. The entire addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0185c28 through part of 0188a19. Editorial apparatus is excluded.
+- Preserve the full dhyāna factors, formless attainments, nine grades, unobstructed/liberation paths, causes, conditions, and successive concentration counts. Keep present cultivation distinct from cultivation for the future, and pure concentrations distinct from those free of outflows.
+- Continue initial and sustained thought for 覺觀, joy distinct from happiness/pleasure, and savoring for 味 in meditation contexts. 名因 retains its source label alongside the literal cause by designation, without silently substituting a reconstructed term. The conclusion distinguishes concentration used for personal enjoyment from the bodhisattva's compassionate perfection.
+- Each Chinese paragraph and English counterpart have their own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop.
+
 ## Translation progress — 2026-12-03
 
 - Fascicle 17 now ends with the four-dhyāna verse at 「是故佛世尊，第四禪中說，先已斷憂喜，今則除苦樂。」
