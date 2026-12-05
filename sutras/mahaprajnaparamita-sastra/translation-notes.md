@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-05
+
+- Fascicle 17 is complete, ending at 「是故但以愛名味，不以餘結為味。」 Fascicle 18 begins Part Twenty-Nine and now ends at 「一切諸法相亦如是，是名諸法實相。」
+- Resume within 0190b18: 「如〈讚般若波羅蜜偈〉說：『般若波羅蜜，實法不顛倒，念想觀已除，言語法亦滅。』」 (retain source quotation punctuation), beginning the verses praising wisdom.
+- Added 3,076 Chinese characters: 2,555 in fascicle 17 and 521 in fascicle 18, excluding punctuation, whitespace, and textual-layer markers. All 40 paragraph pairs (31 and 9 respectively) have individual translation-row elements. Both additions continuously match CBETA XML, Taishō T25, no. 1509, within 0188a19–0190a06 and 0190a15–0190b18. Fascicle headings, colophons, and editorial apparatus are excluded.
+- Preserve the distinction between nondual contemplation and attachment to a meditative state, and between bodhisattva wisdom and Buddha knowledge of all aspects. The lamp analogy remains complete. Translate 彼岸 as the far shore without an added explanation, as confirmed by the user.
+- Uncertain names retain Chinese romanization and source characters: Shangsheli (尚闍利), Dunlunmo (屯崙摩), Tianxu (天須), and Yutuoluojia (欝陀羅伽).
+- Fascicle 18 retains bold sutra/treatise markers and aligned paragraph starts, with blank space below the shorter cell on desktop. The index and fascicle navigation link to the new page; fascicle 17 is marked complete.
+
 ## Translation progress — 2026-12-04
 
 - Fascicle 17 now ends at 「以是故，菩薩心中名禪波羅蜜，餘人但名禪。」
