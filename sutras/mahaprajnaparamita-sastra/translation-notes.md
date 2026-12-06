@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-06
+
+- Fascicle 18 now ends at 「如是等經中，佛說生空。」 after the opening verses praising prajñā, the three vehicles' wisdom, and the introduction of the three interpretive gateways.
+- Resume within 0192c26: 「法空者，如佛說《大空經》中，十二因緣，無明乃至老死」, beginning emptiness of phenomena.
+- Added 3,070 Chinese characters, excluding punctuation and whitespace, in 41 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0190b18 through part of 0192c26. Editorial apparatus is excluded.
+- Preserve the full praise verses, including their paired statements on seeing/not seeing prajñā, without resolving their deliberate paradox. Continue the far shore for 彼岸. The polemical comparisons remain source arguments and questions/replies, not added claims or practical advice.
+- Kunle (蜫勒) retains the Chinese source name without speculative reconstruction. Preserve the three gateways and the associated-characteristics/counteraction examples, numerical textual lengths, and distinction between emptiness of beings and emptiness of phenomena.
+- Each Chinese paragraph and English counterpart have their own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop.
+
 ## Translation progress — 2026-12-05
 
 - Fascicle 17 is complete, ending at 「是故但以愛名味，不以餘結為味。」 Fascicle 18 begins Part Twenty-Nine and now ends at 「一切諸法相亦如是，是名諸法實相。」
