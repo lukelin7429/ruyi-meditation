@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-07
+
+- Fascicle 18 now ends at 「百二法門，如〈千難品〉中說。」
+- Resume within 0195a16: 「復次，有二法：忍辱、柔和。又二法：親敬、供養。二施：財施、法施。」, continuing the classifications of phenomena.
+- Added 3,035 Chinese characters, excluding punctuation and whitespace, in 44 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0192c26 through part of 0195a16. Editorial apparatus is excluded.
+- Preserve the distinction between true emptiness and annihilation, including the salt analogy and the cultivation of merit preceding true emptiness. The ensuing arguments concerning existence, absence, reasons, the elements, and absence of characteristics remain separate contemplative arguments, with questions and replies clearly distinguished.
+- Lunli (論力) and Deer-Head (鹿頭) retain source-based names without speculative Indic reconstructions. The unusual source sentence contrasting views and true emptiness in relation to craving's conditions is retained rather than silently corrected.
+- Each Chinese paragraph and English counterpart have their own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop.
+
 ## Translation progress — 2026-12-06
 
 - Fascicle 18 now ends at 「如是等經中，佛說生空。」 after the opening verses praising prajñā, the three vehicles' wisdom, and the introduction of the three interpretive gateways.
