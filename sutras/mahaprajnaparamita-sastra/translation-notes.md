@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-08
+
+- Fascicle 18 is complete, ending at 「是略說般若波羅蜜義，後當廣說。」
+- Resume in fascicle 19 at 0197b19: 「〖經〗『菩薩摩訶薩以不住法住般若波羅蜜中，不生故，應具足四念處、四正懃、四如意足、五根、五力、七覺分、八聖道分。』」 Check the XML line boundary before extraction; exclude fascicle headings and the translator byline.
+- Added 3,194 Chinese characters, excluding punctuation and whitespace, in 51 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0195a16 through 0197b09. Original inline glosses are retained; editorial apparatus and the closing fascicle title are excluded.
+- Preserve the enumerated classifications, the distinction between non-attainment and failure to obtain a worldly aim, and the separate explanations of wisdom arising through individual paramitas. The text's comparisons with other teachings remain attributed arguments. Do not reduce non-attainment to the absence of merit, wisdom, or growth in wholesome roots.
+- Each Chinese paragraph and English counterpart have their own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop. Fascicle 18 now contains 145 aligned paragraph pairs.
+
 ## Translation progress — 2026-12-07
 
 - Fascicle 18 now ends at 「百二法門，如〈千難品〉中說。」
