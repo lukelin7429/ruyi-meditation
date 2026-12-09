@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-09
+
+- Fascicle 19 has begun, covering Part Thirty-One on the thirty-seven factors of awakening, their place in the bodhisattva path, their progressive development, the four foundations of mindfulness, the contemplation of the body, and the beginning of the contemplation of feeling.
+- Added 3,058 Chinese characters, excluding punctuation, whitespace, and sutra/treatise markers, in 60 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0197b19 through 0199c13. Fascicle headings, the translator byline, and editorial apparatus are excluded.
+- The current endpoint is 「狂惑顛倒無智故，不知涅槃常樂處！」 Resume at 0199c14: 「行者觀是樂受，以實知之，無有樂也，但有眾苦。」
+- Preserve the distinction between learning the paths of the other vehicles and realizing their attainments, the arrow-supporting-arrow analogy, and the medicine analogy. The body contemplations retain the source's historical physiological descriptions and attributed arguments without adding modern claims. Sutra and treatise markers remain bold.
+- Every corresponding Chinese and English paragraph begins in its own translation-row, with aligned starts and blank space below the shorter cell on desktop. The index links to fascicle 19, and fascicles 18 and 19 have forward and backward navigation respectively.
+
 ## Translation progress — 2026-12-08
 
 - Fascicle 18 is complete, ending at 「是略說般若波羅蜜義，後當廣說。」
