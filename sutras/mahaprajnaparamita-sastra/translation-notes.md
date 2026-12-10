@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-10
+
+- Added 3,142 Chinese characters, excluding punctuation and whitespace, in 78 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0199c14 through part of 0202a05. Editorial apparatus is excluded.
+- The current endpoint is 「如是等義，〈千難〉中廣說。」 Resume within 0202a05: 「問曰：何等為內身？何等為外身？如內身、外身皆已攝盡，何以復說內外身觀？」
+- This addition completes the introductory contemplation of feeling, mind, and dharmas and the Abhidharma analysis of the three modes of mindfulness: in its own nature (性念處), together with associated factors (共念處), and in terms of its objects (緣念處).
+- Preserve the distinction between worldly pleasure and uncontaminated happiness: the answer explicitly denies that the latter is suffering in the sense under discussion. Keep the sheep-and-tiger and aging-clothes analogies, the attributed self/soul debate, and all four-alternative classifications.
+- Technical terms: 有漏/無漏 = contaminated/uncontaminated; 相應因 = associated cause; 數緣盡/非數緣盡 = cessation through discernment/cessation without discernment. In this classification, 受/非受 concerns bodily appropriation, not the feeling aggregate; 報 means karmic maturation. Retain the source distinction between surpassable dharmas and unsurpassable nirvana.
+- Each Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop. Fascicle 19 now contains 138 aligned paragraph pairs.
+
 ## Translation progress — 2026-12-09
 
 - Fascicle 19 has begun, covering Part Thirty-One on the thirty-seven factors of awakening, their place in the bodhisattva path, their progressive development, the four foundations of mindfulness, the contemplation of the body, and the beginning of the contemplation of feeling.
