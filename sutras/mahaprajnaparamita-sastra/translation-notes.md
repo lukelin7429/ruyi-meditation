@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-11 (second continuation)
+
+- Fascicle 19 is complete, ending at 「若菩薩摩訶薩能觀是三十七品，得過聲聞、辟支佛地，入菩薩位中，漸漸得成一切種智。」 Fascicle 20 has begun with Part Thirty-Two on the three samadhis.
+- Added 3,283 Chinese characters: 2,227 in fascicle 19 and 1,056 in fascicle 20, excluding punctuation, whitespace, textual-layer markers, fascicle titles, and the translator byline. All 63 new paragraph pairs (40 and 23 respectively) are individually aligned. Both additions continuously match CBETA XML, Taishō T25, no. 1509, within 0204a27–0205c21 and 0206a08–0206c17. Editorial apparatus is excluded.
+- The current endpoint in fascicle 20 is 「無作者，既知無相，都無所作，是名無作門。」 Resume within 0206c17: 「問曰：是三種，以智慧觀空、觀無相、觀無作；是智慧，何以故名三昧？」
+- Preserve the complete five-faculty descriptions, the distinction between faculties and powers, true joy versus attachment to joy, and the nondual interpretations of right thought, speech, action, and livelihood. The analysis of going keeps its successive questions and replies separate.
+- In fascicle 20, 得解觀 is contemplation through imaginative resolution, contrasted with contemplation of reality (實觀). Keep the meditative color exercise, the six-elements argument, the body/parts argument, and the full puppet-and-sound verse. Avoid speculative substitutions for the source arguments.
+- Every Chinese paragraph and English counterpart has its own translation-row. Fascicle 19 contains 244 paired rows; fascicle 20 contains 23. The index and navigation link to fascicle 20, with fascicle 19 marked complete. Sutra and treatise markers remain bold.
+
 ## Translation progress — 2026-12-11
 
 - Added 3,185 Chinese characters, excluding punctuation and whitespace, in 66 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0202a05 through part of 0204a27. Editorial apparatus is excluded.
