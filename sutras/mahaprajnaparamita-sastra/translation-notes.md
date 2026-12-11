@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-11
+
+- Added 3,185 Chinese characters, excluding punctuation and whitespace, in 66 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0202a05 through part of 0204a27. Editorial apparatus is excluded.
+- The current endpoint is 「四正懃，四如意足，亦如是應分別，觀空無處所。」 Resume within 0204a27: 「云何為菩薩所行五根？菩薩摩訶薩觀五根、修五根。」
+- This addition covers internal/external contemplation, right efforts, bases of spiritual power, faculties and powers, awakening factors, the noble eightfold path, and the Mahayana contemplation of body, feeling, mind, and dharmas. Keep the two presentations (shravaka and Mahayana) distinct and retain the numerical distributions across meditative grounds.
+- Preserve the source's repeated distinctions, including its one hundred and eight internal feelings, four verbal forms of wrong livelihood versus five forms overall, and its classification of the moral-discipline division as an associated cause. These are source statements, not silently harmonized with other presentations.
+- The ox and cart analogy, provisional bodily existence, adventitious afflictions, non-arising, and the three liberation gates remain explicit. Right thought corresponds to 正思惟 and to 正行 in the ensuing numerical enumeration. Continue the established contaminated/uncontaminated terminology.
+- Each Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop. Fascicle 19 now contains 204 aligned paragraph pairs.
+
 ## Translation progress — 2026-12-10
 
 - Added 3,142 Chinese characters, excluding punctuation and whitespace, in 78 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0199c14 through part of 0202a05. Editorial apparatus is excluded.
