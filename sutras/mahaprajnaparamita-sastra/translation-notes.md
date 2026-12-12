@@ -61,6 +61,16 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-12
+
+- Added 3,093 Chinese characters, excluding punctuation and whitespace, in 53 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0206c17 through part of 0209a08. Editorial apparatus is excluded.
+- The current endpoint is 「以是故，《無盡意菩薩問》中說慈有三種：一者、眾生緣，二者、法緣，三者、無緣。」 Resume within 0209a08: 「問曰：是四無量心云何行？」
+- This addition covers the three samadhis and liberation gates, their modes and meditative grounds, the emptiness/karma debate, the relation between the three gates, Abhidharma classifications of the four dhyanas, bodhisattva meditation in emptiness, and the opening explanation of the four immeasurable minds.
+- Preserve the distinction between emptiness and denying karmic efficacy, and between Abhidharma and Mahayana presentations. The city-and-gates, king-and-attendants, honey-in-a-river, medicine, and poison analogies remain complete.
+- 覺/觀 in the dhyana analysis = initial application/sustained examination. 次第/與次第緣 distinguishes being immediately preceded from serving as an immediately antecedent condition. 與緣/緣 here distinguishes serving as an object from taking an object. In 五受眾/五不受眾, 受 concerns appropriation, while 受相應 in the dhyana analysis means association with feeling.
+- Keep the source's three kinds of loving-kindness: taking beings as object, taking dharmas as object, and without an object. Do not harmonize its contaminated/uncontaminated classification with other presentations.
+- Every Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop. Fascicle 20 now contains 76 aligned paragraph pairs.
+
 ## Translation progress — 2026-12-11 (second continuation)
 
 - Fascicle 19 is complete, ending at 「若菩薩摩訶薩能觀是三十七品，得過聲聞、辟支佛地，入菩薩位中，漸漸得成一切種智。」 Fascicle 20 has begun with Part Thirty-Two on the three samadhis.
