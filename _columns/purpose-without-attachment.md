@@ -3,7 +3,7 @@ title: Purpose Without Attachment
 author: Dom Jones
 original_date: 2026-12-12
 tags: [ruyi, column, dom-jones, dharma, noble-search, middle-way, right-effort, non-attachment, teaching, in-the-buddhas-words]
-source: "Dom Jones, In the Buddha's Words reading class with Luke Lin (revised by the author, December 12, 2026)"
+source: "Dom Jones, In the Buddha's Words reading class with Luke Lin (revised by the author, December 12, 2026; lightly edited by Luke Lin)"
 slug: purpose-without-attachment
 ---
 
@@ -17,13 +17,13 @@ To reflect on how that plays out in real life, I looked closely at a goal that I
 
 ## Sorting Out the Two Searches
 
-In MN 26, the Buddha defines the **ignoble search** (*anariyapariyesanā*) with quiet clarity: being oneself subject to birth, aging, illness, death, sorrow, and change, one seeks security in what is also subject to those very things. The teaching isn’t telling us to abandon purposeful goals; it is pointing out what happens when we lean on impermanent outcomes for lasting peace. Even in meaningful educational work, the ignoble search creeps in whenever I quietly rely on things I cannot ultimately hold onto—hoping a lesson goes smoothly without a single hiccup, wanting a program milestone to unfold right on schedule, or feeling unsettled when a student doesn't immediately grasp what I am trying to share. Every one of those outcomes—smooth execution, measurable progress, external recognition—is conditioned and constantly shifting. Whenever I treat those shifting results as the foundation of my peace, I am asking something impermanent to carry a weight it was never meant to hold.
+In MN 26, the Buddha defines the **ignoble search** (*anariyapariyesanā*) with quiet clarity: being oneself subject to birth, aging, illness, death, sorrow, and defilement, one seeks security in what is also subject to those very things. The teaching isn’t telling us to abandon purposeful goals; it is pointing out what happens when we lean on impermanent outcomes for lasting peace. Even in meaningful educational work, the ignoble search creeps in whenever I quietly rely on things I cannot ultimately hold onto—hoping a lesson goes smoothly without a single hiccup, wanting a program milestone to unfold right on schedule, or feeling unsettled when a student doesn't immediately grasp what I am trying to share. Every one of those outcomes—smooth execution, measurable progress, external recognition—is conditioned and constantly shifting. Whenever I treat those shifting results as the foundation of my peace, I am asking something impermanent to carry a weight it was never meant to hold.
 
 At the same time, woven right into that work is what points toward the **noble search** (*ariyapariyesanā*)—cultivating qualities of heart and mind that cannot be shaken by circumstance. When I sit beside a shy third-grader in Changhua and encourage her to speak up in a new language, or when I design a lesson around kindness, gratitude, and respect simply because those values matter, the focus shifts. The work is no longer about securing a particular outcome; it becomes an expression of care, patience, and presence. The goal moves from being a measure of success to an act of genuine service.
 
 ## The Middle Way in Action
 
-This is where the First Discourse, the *Dhammacakkappavattana Sutta* (SN 56:11), brings everything into balance. When the Buddha teaches the **middle way**, he isn’t asking us to dim our dedication into lukewarm "moderation." Rather, he points to a path of clear understanding that avoids two unhelpful extremes: **sensual indulgence** (coasting, avoiding effort, or chasing comfort) and **self-torment** (pushing ourselves into exhaustion, rigid perfectionism, and burnout).
+This is where the First Discourse, the *Dhammacakkappavattana Sutta* (SN 56:11), brings everything into balance. When the Buddha teaches the **middle way**, he isn’t asking us to dim our dedication into lukewarm "moderation." Rather, he points to a path of clear understanding that avoids two unhelpful extremes: **sensual indulgence** (devotion to sense pleasures and comfort, which in daily life can also look like coasting or avoiding effort) and **self-torment** (pushing ourselves into exhaustion, rigid perfectionism, and burnout).
 
 Like many dedicated teachers and builders, I know how easy it is to mistake relentless over-working for sincerity—believing that if I am not stretching myself thin, I am not giving enough. A goal rooted in the middle way looks very different. It means arriving at those Changhua schools fully prepared, energized, and attentive, while refusing to beat myself up when a train runs late, a schedule shifts, or a class unfolds differently than planned. I bring my full care to the preparation and the room, without turning the outcome into a source of inner strain.
 
