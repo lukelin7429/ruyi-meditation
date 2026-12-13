@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-13 (second continuation)
+
+- Fascicle 20 is complete, ending at 「是名四無色定義。如是等種種，略說四無色。」 Resume in fascicle 21 at 0215a07: 「八背捨者，內有色，外亦觀色，是初背捨。」 Exclude the fascicle title, section metadata, and author/translator bylines.
+- Added 3,344 Chinese characters, excluding punctuation and whitespace, in 58 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0211a24 through 0213b26. Editorial apparatus and the closing fascicle title are excluded.
+- This addition completes the rewards and destinations of the four immeasurable minds, then explains the four formless attainments, their acquisition, Abhidharma classifications and causal relations, and their emptiness in the Mahayana. The Buddha's stated protective benefits remain explicitly attributed to the source.
+- Preserve the source's contrasting presentations of the immeasurable minds in the formless realm and its contaminated/uncontaminated distinctions. Keep all four-alternative classifications, the distinction between contaminants (漏) and contaminated dharmas (有漏), and the arhat's final mental event in the immediately antecedent condition analysis.
+- 智緣盡/非智緣盡 use cessation through discernment/cessation without discernment, consistent with 數緣盡/非數緣盡 in earlier passages. 身見 is identity view. Mingwang (明網) retains the source name without speculative Indic reconstruction. The duplicated 諸法 in the final answer is retained in Chinese without duplicating it mechanically in English.
+- Every Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop. Fascicle 20 contains 190 aligned paragraph pairs. The index and page status now mark it complete.
+
 ## Translation progress — 2026-12-13
 
 - Added exactly 3,000 Chinese characters, excluding punctuation and whitespace, in 56 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0209a08 through part of 0211a24. Original source characters, including the supplementary-plane character in dry cow dung, are retained; editorial apparatus is excluded.
