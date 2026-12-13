@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-13
+
+- Added exactly 3,000 Chinese characters, excluding punctuation and whitespace, in 56 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0209a08 through part of 0211a24. Original source characters, including the supplementary-plane character in dry cow dung, are retained; editorial apparatus is excluded.
+- The current endpoint is 「樂力弱故，二分乃強；苦力多故，一處足明。」 Resume within 0211a24: 「問曰：行是四無量心，得何等果報？」
+- This addition explains cultivation of the four immeasurable minds, the meanings of vast/great/immeasurable, the three kinds of loving-kindness, happiness versus joy, equanimity, actual bodhisattva benefit, and two meanings of immeasurable. Preserve all alternative explanations rather than merging their distinctions.
+- Equanimity relinquishes the three contemplative minds, not beings. Keep the distinction between contemplative wishing and actual benefit through vows, merit, the paramitas, and Buddhahood. The liberation debate distinguishes conventional discourse from ultimate truth and truly immeasurable things from quantities beyond ordinary capacity to measure.
+- Weituoshu (違陀輸), Ashoka's younger brother, retains source-based romanization and Chinese characters without a speculative Indic reconstruction. Retain the seven-day kingship/death-warning narrative and the needle-prick analogy. The medicine analogy stays with its explanation of happiness and joy, before the next question.
+- Each Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space below the shorter cell on desktop. Fascicle 20 now contains 132 aligned paragraph pairs.
+
 ## Translation progress — 2026-12-12
 
 - Added 3,093 Chinese characters, excluding punctuation and whitespace, in 53 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0206c17 through part of 0209a08. Editorial apparatus is excluded.
