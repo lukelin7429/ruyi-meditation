@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-14
+
+- Fascicle 21 has begun with Part Thirty-Four on the eight liberations. Added 3,146 Chinese characters, excluding punctuation, whitespace, and textual-layer markers, in 53 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0215a07 through 0217b05. Editorial apparatus, the fascicle title, and author/translator bylines are excluded.
+- The current endpoint is 「三惡道眾生，不得修道業；已得此人身，當勉自益利！」 Resume at 0217b06: 「行者到死屍邊，見死屍膖脹，如韋囊盛風，異於本相，心生厭畏」.
+- This addition covers the eight liberations, liberation of purity, eight bases of mastery, ten totality bases, nine successive attainments, and the introduction to the nine corpse contemplations. Preserve the distinction between contemplation of reality and contemplation through imaginative resolution, and the progressive renaming from liberation to mastery to totality.
+- 背捨 continues as liberation, with its turning-away/relinquishing explanation retained. 勝處 = bases of mastery; 一切處 = totality bases; 得解觀 = contemplation through imaginative resolution. Keep the source's numerical and contaminated/uncontaminated classifications rather than silently harmonizing them with other systems.
+- Uncertain names retain source-based forms: Mount Jinjing (金精), youmojia flower (優摩伽). The white-bone/light exercise, horse-and-bandits analogy, and all death-remembrance verses remain complete. The new sutra/treatise markers introducing the nine contemplations remain bold.
+- Each Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space below the shorter cell on desktop. Fascicle 21 contains 53 paired rows. The index and navigation now link fascicles 20 and 21.
+
 ## Translation progress — 2026-12-13 (second continuation)
 
 - Fascicle 20 is complete, ending at 「是名四無色定義。如是等種種，略說四無色。」 Resume in fascicle 21 at 0215a07: 「八背捨者，內有色，外亦觀色，是初背捨。」 Exclude the fascicle title, section metadata, and author/translator bylines.
