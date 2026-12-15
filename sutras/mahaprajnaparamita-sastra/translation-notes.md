@@ -61,6 +61,15 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-15
+
+- Added 3,255 Chinese characters, excluding punctuation, whitespace, and textual-layer markers, in 45 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0217b06 through part of 0219c08. Editorial apparatus is excluded; original inline glosses in the banner narrative are retained.
+- The current endpoint is 「經中佛自說如是名號，應當作是念佛。」 Resume within 0219c08: 「復次，一切種種功德，盡在於佛。佛是劫初轉輪聖王摩訶三磨陀等種」.
+- This addition completes the nine corpse contemplations and their relation to the ten perceptions, seven attachments, meditative grounds, and bodhisattva practice. It then introduces the eight recollections, their removal of fear, and the Buddha's ten epithets.
+- Preserve all corpse descriptions as source contemplations; keep the moth, drowning-person, banners, and two-wheeled-cart analogies complete. Continue the far shore where crossing is expressed, with no added gloss. The bodhisattva does not reify impurity or prematurely seek nirvana; retain the gratification/danger/escape passage.
+- The ten epithets retain their source explanations: Tathagata (Thus Come/Thus Gone), Arhat, Samyak-sambuddha, Vidya-carana-sampanna, Sugata, Lokavid, Anuttara-purusha-damya-sarathi, Shasta-deva-manushyanam, Buddha, and Bhagavat. Keep the distinct recollections of others' virtues and one's own qualities, and the sixteen modes of mindfulness of breathing.
+- Each Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space below the shorter cell on desktop. Fascicle 21 now contains 98 paired rows. Sutra and treatise markers remain bold.
+
 ## Translation progress — 2026-12-14
 
 - Fascicle 21 has begun with Part Thirty-Four on the eight liberations. Added 3,146 Chinese characters, excluding punctuation, whitespace, and textual-layer markers, in 53 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0215a07 through 0217b05. Editorial apparatus, the fascicle title, and author/translator bylines are excluded.
