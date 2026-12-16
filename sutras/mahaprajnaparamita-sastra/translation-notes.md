@@ -61,6 +61,16 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-16
+
+- Fascicle 21 is complete, ending at 「如是等，如《阿毘曇》中廣分別。」 Fascicle 22 begins Part Thirty-Six Continued on the eight recollections, opening with recollection of the Dharma.
+- Added 3,231 Chinese characters: 2,349 in fascicle 21 and 882 in fascicle 22, excluding punctuation, whitespace, fascicle titles, metadata, and author/translator bylines. All 40 new paragraph pairs (28 and 12 respectively) are individually aligned. Both additions continuously match CBETA XML, Taishō T25, no. 1509, within 0219c08–0221b08 and 0221b17–0222a16. Editorial apparatus is excluded.
+- The current endpoint in fascicle 22 is 「心淨人亦如是，聞法即染，得法眼淨，是名『不待時』。」 Resume within 0222a16: 「『能到善處』者，是三十七無漏道法，能將人到涅槃」, retaining the source quotation marks.
+- Preserve the full birth-marks narrative, thunderstorm and Sunrise Samadhi accounts, and all five aggregates of moral discipline, concentration, wisdom, liberation, and knowledge/vision of liberation. Keep Nanda and the dragon examples explicitly within the source's account of the Buddha's knowledge of individual conditions of liberation.
+- Uncertain names retain source-based forms: Pojia (婆伽), Atoumo (阿頭摩), Poshoushu (婆蹉首羅), and Yanfu (閻浮). Common established names retain standard forms. 共解脫 is liberation in both respects; 時解脫 retains the established dependence on favorable circumstances.
+- In fascicle 22, 巧出 = skillfully leads out; 得今世果 = bears fruit in this life; 無熱惱 = free from torment; 不待時 = not dependent on a particular time. Preserve the distinction between conventional rules about time and the completeness of the causes and conditions for realization.
+- Every Chinese paragraph and English counterpart has its own translation-row. Fascicle 21 contains 126 paired rows; fascicle 22 contains 12. The index and navigation link to fascicle 22, and fascicle 21 is marked complete.
+
 ## Translation progress — 2026-12-15
 
 - Added 3,255 Chinese characters, excluding punctuation, whitespace, and textual-layer markers, in 45 individually aligned paragraph pairs. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from 0217b06 through part of 0219c08. Editorial apparatus is excluded; original inline glosses in the banner narrative are retained.
