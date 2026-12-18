@@ -61,6 +61,11 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-18 (second continuation)
+
+- Added 3,061 Chinese characters in 31 aligned paragraph pairs, from 0224b04 through part of 0226c15. This completes recollection of the Sangha and moral discipline and begins recollection of relinquishment.
+- Resume within 0226c15 at 「譬如有兄弟二人，各擔十斤金行道中，更無餘伴。」
+
 ## Translation progress — 2026-12-18
 
 - Added 3,071 Chinese characters in 42 aligned paragraph pairs to fascicle 22, from within 0222a16 through 0224b03. The Chinese text matches the continuous CBETA passage.
