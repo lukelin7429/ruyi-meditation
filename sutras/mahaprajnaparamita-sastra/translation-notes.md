@@ -61,6 +61,12 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-18
+
+- Added 3,071 Chinese characters in 42 aligned paragraph pairs to fascicle 22, from within 0222a16 through 0224b03. The Chinese text matches the continuous CBETA passage.
+- This addition completes recollection of the Dharma and begins recollection of the Sangha, including the three Dharma seals and the field of merit. Preserve the distinction between conditioned impermanence and universal non-self.
+- Resume at 0224b04: 「諸沙彌等皆是大阿羅漢，如打師子頭，欻然從坐起而說偈言」. The preceding verse is the steward's explanation of the donor's preference.
+
 ## Translation progress — 2026-12-16
 
 - Fascicle 21 is complete, ending at 「如是等，如《阿毘曇》中廣分別。」 Fascicle 22 begins Part Thirty-Six Continued on the eight recollections, opening with recollection of the Dharma.
