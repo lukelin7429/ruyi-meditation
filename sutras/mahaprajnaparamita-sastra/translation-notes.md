@@ -61,6 +61,11 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-19
+
+- Added 3,031 Chinese characters in 26 aligned paragraph pairs. Fascicle 22 is complete, with 2,705 characters added from within 0226c15 through 0228c24. Fascicle 23 begins with 326 characters from 0229a07 through 0229a27.
+- Resume at 「問曰：菩薩何以故行是無常想？」 in fascicle 23.
+
 ## Translation progress — 2026-12-18 (second continuation)
 
 - Added 3,061 Chinese characters in 31 aligned paragraph pairs, from 0224b04 through part of 0226c15. This completes recollection of the Sangha and moral discipline and begins recollection of relinquishment.
