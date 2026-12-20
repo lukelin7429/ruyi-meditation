@@ -61,6 +61,11 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-20
+
+- Added 3,450 Chinese characters in 21 aligned paragraph pairs to fascicle 23, from within 0231b29 through 0234a14. This completes the ten perceptions and the eleven kinds of knowledge.
+- Resume at the sutra passage beginning 「三三昧：有覺有觀三昧」.
+
 ## Translation progress — 2026-12-19 (second continuation)
 
 - Added 3,061 Chinese characters in 22 aligned paragraph pairs to fascicle 23, from 0229a28 through part of 0231b29. This completes the discussions of impermanence, suffering, and non-self and begins the contemplation of the impurity of food.
