@@ -61,6 +61,11 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-22
+
+- Added 3,031 Chinese characters in 21 aligned paragraph pairs. Completed fascicle 23 with 1,463 characters from 0234a15 through 0235a19. Began fascicle 24 with 1,568 characters from 0235a28 through part of 0236b12.
+- Resume within 0236b12 at 「復次，佛在王舍城耆闍崛山中說是般若波羅蜜時」.
+
 ## Translation progress — 2026-12-20
 
 - Added 3,450 Chinese characters in 21 aligned paragraph pairs to fascicle 23, from within 0231b29 through 0234a14. This completes the ten perceptions and the eleven kinds of knowledge.
