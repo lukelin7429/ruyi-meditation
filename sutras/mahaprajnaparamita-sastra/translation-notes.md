@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-23
+
+- Added 5,144 Chinese characters, excluding punctuation and whitespace, in 37 individually aligned paragraph pairs to fascicle 24. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0236b12 through part of 0240a12. Original inline glosses are retained and editorial apparatus is excluded.
+- The current endpoint is 「如是等種種別異，佛悉遍知，無能壞、無能勝，是名『第六力』。」 Resume within 0240a12 at 「『一切至處道智力』者。」, retaining the source quotation marks.
+- This addition continues the reasons for teaching ten powers and completes the explanations of the first six powers. Preserve the source-attributed possible/impossible classifications, the full karmic-result discussion, and the distinction between dispositions (accumulated habit) and inclinations (arising with conditions).
+- 轉治 is rendered as a misapplied remedy, following the deliberately mismatched examples; 不轉治 is proper application. 衣裓慧 retains its garment-fold image. Uncertain names retain source forms: Shouluo (首羅), Fujialuopo (弗迦羅婆), Xumichaduoluo (須彌剎多羅), and Shibaluo (施跋羅). The inline parentage gloss remains with Shibaluo.
+- Every Chinese paragraph and English counterpart has its own translation-row, preserving aligned starts and blank space beneath the shorter cell on desktop. Fascicle 24 now contains 48 aligned paragraph pairs.
+
 ## Translation progress — 2026-12-22
 
 - Added 3,031 Chinese characters in 21 aligned paragraph pairs. Completed fascicle 23 with 1,463 characters from 0234a15 through 0235a19. Began fascicle 24 with 1,568 characters from 0235a28 through part of 0236b12.
