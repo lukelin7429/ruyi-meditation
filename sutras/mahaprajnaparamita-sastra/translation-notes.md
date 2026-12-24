@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-24
+
+- Added 5,220 Chinese characters, excluding punctuation, whitespace, and textual-layer markers, in 29 individually aligned paragraph pairs. Both additions continuously match CBETA XML, Taishō T25, no. 1509; original inline glosses are retained and editorial apparatus is excluded.
+- Completed fascicle 24 with 1,909 characters in 12 pairs, from within 0240a12 through 0241b15, ending 「是為以聲聞法略說十力義。」 The page now contains 60 aligned pairs. This completes powers seven through ten and the closing explanation of why the Buddha describes his own qualities.
+- Began fascicle 25 with 3,311 characters in 17 pairs, from 0241b24 through 0243c24, ending 「如是等因緣功德力故，至誠言：『我安立阿梨沙住處。』」 Resume at 0243c25: 「『眾中師子吼』者，眾名八眾：沙門眾、婆羅門眾、剎利眾、天眾、四天王眾、三十三天眾、魔眾、梵眾。」
+- This addition covers the four fearlessnesses, their relation to the ten powers, and the claims they protect. 阿梨沙 retains Arya with the original gloss meaning noble leader; 秦言 is not translated literally. Uncertain proper names retain the Chinese source alongside romanization.
+- Every corresponding Chinese and English paragraph begins at the same horizontal level on desktop, using its own translation-row. Allow blank space beneath the shorter cell. Preserve this rule in future additions.
+
 ## Translation progress — 2026-12-23
 
 - Added 5,144 Chinese characters, excluding punctuation and whitespace, in 37 individually aligned paragraph pairs to fascicle 24. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0236b12 through part of 0240a12. Original inline glosses are retained and editorial apparatus is excluded.
