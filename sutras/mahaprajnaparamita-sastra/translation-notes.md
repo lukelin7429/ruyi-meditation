@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-25
+
+- Added 5,074 Chinese characters, excluding punctuation and whitespace, in 34 individually aligned paragraph pairs. Both additions continuously match CBETA XML, Taishō T25, no. 1509, retaining original inline glosses and excluding editorial apparatus.
+- Completed fascicle 25 with 4,757 characters in 32 pairs, from 0243c25 through 0247b02. Its page now contains 49 paired rows. This covers the lion roar, turning the Brahma wheel, fearlessness and emptiness, bodhisattva powers and fearlessnesses, and the four unobstructed knowledges.
+- Began fascicle 26 with 317 characters in two pairs, from 0247b11 through the beginning of 0247c01, ending 「以是故，前十八不名不共。」 Resume within 0247c01 at 「問曰：何以故佛『無身失』、『無口失』？」
+- 梵輪 retains Brahma wheel, with the source explanation of purity. The four unobstructed knowledges are meaning, dharmas, language, and eloquence; the source's distinction between referents, names, verbal expression, and free exposition remains explicit. Preserve the source's complete lists and repeated classifications, including its descriptions of who fears the lion roar and its four groups of remedial teachings.
+- Each corresponding Chinese and English paragraph has its own translation-row so that their starts align horizontally on desktop. Blank space below the shorter paragraph is intentional.
+
 ## Translation progress — 2026-12-24
 
 - Added 5,220 Chinese characters, excluding punctuation, whitespace, and textual-layer markers, in 29 individually aligned paragraph pairs. Both additions continuously match CBETA XML, Taishō T25, no. 1509; original inline glosses are retained and editorial apparatus is excluded.
