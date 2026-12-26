@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-26
+
+- Added 5,195 Chinese characters, excluding punctuation and whitespace, in 39 individually aligned paragraph pairs to fascicle 26. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0247c01 through part of 0251b06. Original inline glosses are retained and editorial apparatus excluded. The page now contains 41 paired rows.
+- The endpoint is 「如是等身、口業，先無智慧，亦不隨智慧行。佛無是事。」 Resume within 0251b06 at 「問曰：若爾者，佛或時身、口業亦似不隨智慧行。」
+- This addition explains bodily and verbal faultlessness, faultless mindfulness, no differing perceptions, no unconcentrated mind, equanimity after discernment, the six undiminished qualities, and the opening explanation of action following wisdom. Distinguish aspiration (欲) from craving, and preserve the source's distinction between no failure of mindfulness and undiminished mindfulness.
+- 無不知已捨 is equanimity only after discernment; where 捨 means leaving beings aside, retain that contextual sense. Knowledge and vision of liberation retains both knowing and seeing and the full Abhidharma classification. The Shurangama citation refers to the Mahayana text named in the source; no identification with a modern edition is supplied.
+- Preserve each corresponding Chinese and English paragraph in its own translation-row, with aligned starts on desktop and intentional blank space below the shorter paragraph.
+
 ## Translation progress — 2026-12-25
 
 - Added 5,074 Chinese characters, excluding punctuation and whitespace, in 34 individually aligned paragraph pairs. Both additions continuously match CBETA XML, Taishō T25, no. 1509, retaining original inline glosses and excluding editorial apparatus.
