@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-27
+
+- Added 5,841 Chinese characters, excluding punctuation and whitespace, in 43 individually aligned paragraph pairs to fascicle 26. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0251b06 through part of 0255b25. Original inline glosses are retained and editorial apparatus excluded. The page now contains 84 paired rows.
+- The endpoint is 「如是等，略說佛十八不共法義。」 Resume within 0255b25 at 「問曰：若爾者，迦栴延尼子何以言『十力、四無所畏、大悲、三不共意止，名為十八不共法』？」 Fascicle 26 is still in progress; this is a subsection conclusion, not its end.
+- This addition answers apparent exceptions to action following wisdom: visiting other schools, displaying bodily marks, stern speech, the stone bowl, receiving food, unanswered questions, teachings of self and no self, and existence and emptiness. It also explains unobstructed knowledge of the three times. Preserve the distinct voices of objections and answers, including the differing accounts of past and future existence.
+- Retain the distinction between conventional designation and attachment to self, and between emptiness and grasping an emptiness view. The two paths of merit and wisdom complement each other. Uncertain names and the cloth term retain the supplied Chinese rather than silently assuming a modern identification.
+- Each corresponding Chinese and English paragraph remains in its own translation-row, with aligned starts on desktop and intentional blank space beneath the shorter cell. Longer exchanges have been divided at matching textual boundaries.
+
 ## Translation progress — 2026-12-26
 
 - Added 5,195 Chinese characters, excluding punctuation and whitespace, in 39 individually aligned paragraph pairs to fascicle 26. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0247c01 through part of 0251b06. Original inline glosses are retained and editorial apparatus excluded. The page now contains 41 paired rows.
