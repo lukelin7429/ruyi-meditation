@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2026-12-28
+
+- Added 5,137 Chinese characters, excluding punctuation, whitespace, and sutra/treatise markers, in 35 individually aligned paragraph pairs. Both additions continuously match CBETA XML, Taishō T25, no. 1509. Original inline glosses are retained and editorial apparatus excluded.
+- Completed fascicle 26 with 1,071 characters in six pairs, from within 0255b25 through 0256b04. The page now contains 90 paired rows. This concludes the critique of alternative lists and the Abhidharma classification of the eighteen exclusive qualities.
+- Began fascicle 27 with 4,066 characters in 29 pairs, from 0256b13 through part of 0259b05, ending 「如是等略說一切智、一切種智種種差別。」 Resume within 0259b05 at 「問曰：如經中說：『行六波羅蜜、三十七品、十力、四無所畏等諸法，得一切智。』何以故此中說但用道種智得一切智？」
+- The new page covers great loving-kindness and compassion, compassion without grasping beings, classifications of paths, wisdom of the varieties of paths, and the distinction between all-knowledge and knowledge of all modes. Retain the complete numbered path lists, including the original inline gloss concerning the six principles of harmony. 道慧 is wisdom of the path; 道種慧 is wisdom of the varieties of paths; 一切智 is all-knowledge; 一切種智 is knowledge of all modes.
+- Source markers 【經】 and 【論】 are displayed consistently as bold 〖經〗 and 〖論〗; English uses bold Sutra: and Treatise:. Each corresponding Chinese and English paragraph has its own translation-row, preserving aligned starts on desktop and intentional blank space below the shorter cell.
+
 ## Translation progress — 2026-12-27
 
 - Added 5,841 Chinese characters, excluding punctuation and whitespace, in 43 individually aligned paragraph pairs to fascicle 26. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0251b06 through part of 0255b25. Original inline glosses are retained and editorial apparatus excluded. The page now contains 84 paired rows.
