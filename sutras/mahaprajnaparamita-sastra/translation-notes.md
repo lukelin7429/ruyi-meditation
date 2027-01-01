@@ -61,6 +61,14 @@ Each Chinese paragraph and its English counterpart must be placed in their own `
 
 Retain `the far shore` for 彼岸. On 2026-11-21 the user confirmed that no additional explanatory gloss is needed for this expression.
 
+## Translation progress — 2027-01-01
+
+- Added 5,306 Chinese characters, excluding punctuation, whitespace, and sutra/treatise markers, in 45 individually aligned paragraph pairs to fascicle 27. The complete addition continuously matches CBETA XML, Taishō T25, no. 1509, from within 0259b05 through 0263a20. Original inline glosses are retained and editorial apparatus excluded. The page now contains 74 paired rows.
+- The endpoint is 「具足是四法，得入菩薩位。」 Resume at 0263a21, the sutra passage 「欲過聲聞、辟支佛地，住阿鞞跋致地，當學般若波羅蜜！」 Fascicle 27 remains in progress.
+- This addition covers knowledge of paths and all-knowledge, classifications of all dharmas, the Buddha's foremost qualities, exhaustion of residual habits, differing accounts of when afflictions end, entry into the bodhisattva position, and resolve, practice, great compassion, and skillful means. Preserve the objections and responses as distinct voices; the discussion first presents alternative accounts before stating its own conclusion.
+- Distinguish afflictions from their residual habits. The stated conclusion is that afflictions end with acceptance of nonarising and residual habits end at Buddhahood. 無生法忍 remains acceptance of the nonarising of dharmas; 法性生身 is a body born of Dharma nature. 秦言 in the sarvajnata explanation introduces meanings, not a literal reference to Qin. The nested negative classifications of dharmas are retained without simplifying them into a single philosophical claim.
+- Each corresponding Chinese and English paragraph has its own translation-row, with aligned starts on desktop and intentional blank space below the shorter cell. Preserve bold sutra/treatise markers in both languages.
+
 ## Translation progress — 2026-12-28
 
 - Added 5,137 Chinese characters, excluding punctuation, whitespace, and sutra/treatise markers, in 35 individually aligned paragraph pairs. Both additions continuously match CBETA XML, Taishō T25, no. 1509. Original inline glosses are retained and editorial apparatus excluded.
